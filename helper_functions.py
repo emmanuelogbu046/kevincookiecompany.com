@@ -6,7 +6,7 @@ import pandas as pd
 
 
 def shred_customer_json(json_path: Path) -> Dataframe | None:
-    """Extract Customer and Sale details"""
+    """Extract Customer and Sale details from json"""
     if not os.path.isfile(json_path) or json_path.suffix.lower() != ".json":
         raise ValueError("File path must point to a valid JSON file.")
     
