@@ -1,0 +1,212 @@
+[
+	{
+		"customer_id": "CUST001",
+		"first_name": "John",
+		"last_name": "Smith",
+		"email": "john.smith@email.com",
+		"phone": "+44 7700 900001",
+		"city": "London",
+		"country": "UK",
+		"product": {
+			"product_id": "P1001",
+			"product_name": "Laptop",
+			"category": "Electronics",
+			"unit_price": 899.99
+		},
+		"sale": {
+			"sale_id": "S0001",
+			"quantity": 1,
+			"sale_amount": 899.99,
+			"sale_date": "2026-01-15"
+		}
+	},
+	{
+		"customer_id": "CUST002",
+		"first_name": "Mary",
+		"last_name": "Johnson",
+		"email": "mary.johnson@email.com",
+		"phone": "+44 7700 900002",
+		"city": "Manchester",
+		"country": "UK",
+		"product": {
+			"product_id": "P1002",
+			"product_name": "Smartphone",
+			"category": "Electronics",
+			"unit_price": 699.99
+		},
+		"sale": {
+			"sale_id": "S0002",
+			"quantity": 2,
+			"sale_amount": 1399.98,
+			"sale_date": "2026-02-10"
+		}
+	},
+	{
+		"customer_id": "CUST003",
+		"first_name": "David",
+		"last_name": "Brown",
+		"email": "david.brown@email.com",
+		"phone": "+44 7700 900003",
+		"city": "Liverpool",
+		"country": "UK",
+		"product": {
+			"product_id": "P1003",
+			"product_name": "Tablet",
+			"category": "Electronics",
+			"unit_price": 349.99
+		},
+		"sale": {
+			"sale_id": "S0003",
+			"quantity": 1,
+			"sale_amount": 349.99,
+			"sale_date": "2026-02-28"
+		}
+	},
+	{
+		"customer_id": "CUST004",
+		"first_name": "Sarah",
+		"last_name": "Wilson",
+		"email": "sarah.wilson@email.com",
+		"phone": "+44 7700 900004",
+		"city": "Birmingham",
+		"country": "UK",
+		"product": {
+			"product_id": "P1004",
+			"product_name": "Headphones",
+			"category": "Accessories",
+			"unit_price": 129.99
+		},
+		"sale": {
+			"sale_id": "S0004",
+			"quantity": 3,
+			"sale_amount": 389.97,
+			"sale_date": "2026-03-05"
+		}
+	},
+	{
+		"customer_id": "CUST005",
+		"first_name": "James",
+		"last_name": "Taylor",
+		"email": "james.taylor@email.com",
+		"phone": "+44 7700 900005",
+		"city": "Leeds",
+		"country": "UK",
+		"product": {
+			"product_id": "P1005",
+			"product_name": "Monitor",
+			"category": "Electronics",
+			"unit_price": 249.99
+		},
+		"sale": {
+			"sale_id": "S0005",
+			"quantity": 2,
+			"sale_amount": 499.98,
+			"sale_date": "2026-03-20"
+		}
+	},
+	{
+		"customer_id": "CUST006",
+		"first_name": "Emma",
+		"last_name": "White",
+		"email": "emma.white@email.com",
+		"phone": "+44 7700 900006",
+		"city": "Bristol",
+		"country": "UK",
+		"product": {
+			"product_id": "P1006",
+			"product_name": "Keyboard",
+			"category": "Accessories",
+			"unit_price": 79.99
+		},
+		"sale": {
+			"sale_id": "S0006",
+			"quantity": 1,
+			"sale_amount": 79.99,
+			"sale_date": "2026-04-12"
+		}
+	},
+	{
+		"customer_id": "CUST007",
+		"first_name": "Michael",
+		"last_name": "Thomas",
+		"email": "michael.thomas@email.com",
+		"phone": "+44 7700 900007",
+		"city": "Sheffield",
+		"country": "UK",
+		"product": {
+			"product_id": "P1007",
+			"product_name": "Mouse",
+			"category": "Accessories",
+			"unit_price": 34.99
+		},
+		"sale": {
+			"sale_id": "S0007",
+			"quantity": 4,
+			"sale_amount": 139.96,
+			"sale_date": "2026-05-03"
+		}
+	},
+	{
+		"customer_id": "CUST008",
+		"first_name": "Olivia",
+		"last_name": "Evans",
+		"email": "olivia.evans@email.com",
+		"phone": "+44 7700 900008",
+		"city": "Newcastle",
+		"country": "UK",
+		"product": {
+			"product_id": "P1008",
+			"product_name": "Printer",
+			"category": "Office Equipment",
+			"unit_price": 189.99
+		},
+		"sale": {
+			"sale_id": "S0008",
+			"quantity": 1,
+			"sale_amount": 189.99,
+			"sale_date": "2026-05-18"
+		}
+	},
+	{
+		"customer_id": "CUST009",
+		"first_name": "Daniel",
+		"last_name": "Hall",
+		"email": "daniel.hall@email.com",
+		"phone": "+44 7700 900009",
+		"city": "Nottingham",
+		"country": "UK",
+		"product": {
+			"product_id": "P1009",
+			"product_name": "External SSD",
+			"category": "Storage",
+			"unit_price": 149.99
+		},
+		"sale": {
+			"sale_id": "S0009",
+			"quantity": 2,
+			"sale_amount": 299.98,
+			"sale_date": "2026-06-01"
+		}
+	},
+	{
+		"customer_id": "CUST010",
+		"first_name": "Sophia",
+		"last_name": "Green",
+		"email": "sophia.green@email.com",
+		"phone": "+44 7700 900010",
+		"city": "Glasgow",
+		"country": "UK",
+		"product": {
+			"product_id": "P1010",
+			"product_name": "Webcam",
+			"category": "Accessories",
+			"unit_price": 89.99
+		},
+		"sale": {
+			"sale_id": "S0010",
+			"quantity": 1,
+			"sale_amount": 89.99,
+			"sale_date": "2026-06-15"
+		}
+	}
+]
